@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#748FFC</color>
+    <color name="brand_primary_dark">#5C7CFA</color>
+    <color name="brand_accent">#91A7FF</color>
+    <color name="surface_bg">#0F1219</color>
+    <color name="card_bg">#1A1F2E</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+
+    <!-- Keyboard Dark Palette -->
+    <color name="kb_background">#12151E</color>
+    <color name="kb_strip_background">#191D29</color>
+    <color name="kb_key_bg">#252B3B</color>
+    <color name="kb_key_special_bg">#1D2230</color>
+    <color name="kb_key_pressed_bg">#4263EB</color>
+    <color name="kb_key_high_prob_bg">#29365E</color>
+    <color name="kb_key_high_prob_stroke">#748FFC</color>
+    <color name="kb_key_text">#F1F5F9</color>
+    <color name="kb_key_high_prob_text">#DBE4FF</color>
+    <color name="kb_key_subtext">#94A3B8</color>
+    <color name="kb_key_shadow">#44000000</color>
+    <color name="kb_action_bg">#4C6EF5</color>
+    <color name="kb_action_text">#FFFFFF</color>
+    <color name="kb_suggestion_text">#E2E8F0</color>
+    <color name="kb_suggestion_chip_bg">#252B3B</color>
+</resources>
